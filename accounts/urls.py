@@ -1,8 +1,7 @@
 from django.urls import path, include
 from django.views.generic import TemplateView
 from django.contrib.auth.views import LoginView, LogoutView, PasswordChangeView, PasswordChangeDoneView
-from .views import SignUpView, ProfileView  # Only if you defined ProfileView in views.py
-
+from .views import SignUpView, ProfileView
 urlpatterns = [
     path('signup/', SignUpView.as_view(), name='signup'),
     path('', TemplateView.as_view(template_name='home.html'), name='home'),
